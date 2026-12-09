@@ -1,0 +1,27 @@
+{
+  "spu_id": "spu07",
+  "name": "华为 FreeClip 2 耳夹式蓝牙耳机",
+  "model": "FreeClip 2",
+  "brand": "华为 HUAWEI",
+  "category": "3C > 耳机 > 开放式耳夹耳机",
+  "form_factor": "开放式耳夹式",
+  "price_display": "1299",
+  "price_list": null,
+  "price_note": "页面显示 1299，未标注补贴价，原价待确认",
+  "price_reveal": true,
+  "currency": "CNY",
+  "variants": [
+    { "variant_id": "spu07_v01", "color": "潮玩拼色（红/蓝）", "version": "潮玩拼色", "price": 1299, "price_list": null, "in_stock": true },
+    { "variant_id": "spu07_v02", "color": "潮玩拼色（红/黄）", "version": "潮玩拼色", "price": null, "price_list": null, "in_stock": null }
+  ],
+  "specs": { "佩戴方式": "耳夹式（不入耳）", "充电接口": null, "蓝牙版本": null, "续航时间": null, "防护等级": null },
+  "selling_points": ["耳夹式不入耳", "潮玩拼色外观", "同系列含典藏版与标准版"],
+  "review_count": "1万+",
+  "rank_note": "蓝牙耳机热卖榜·第8名",
+  "services": [],
+  "return_policy": null,
+  "source_url": null,
+  "captured_at": "2026-12-09",
+  "_missing": ["原价与是否参与补贴", "红/黄配色的实际价格", "服务条款", "续航/防护/蓝牙版本", "商品介绍卖点", "商品页正式地址"],
+  "_note": "与 spu03 OPPO Enco Clip2 同为开放式耳夹式，价格差约一倍（1299 vs 611.15），适合构造跨品牌同形态对比题"
+}

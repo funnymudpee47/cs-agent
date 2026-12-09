@@ -1,0 +1,29 @@
+{
+  "spu_id": "spu09",
+  "name": "华为 FreeBuds Neo 电竞低延迟降噪蓝牙耳机",
+  "model": "FreeBuds Neo",
+  "brand": "华为 HUAWEI",
+  "category": "3C > 耳机 > 真无线耳机",
+  "form_factor": "入耳式",
+  "price_display": "461.55",
+  "price_list": "649",
+  "price_note": "国家补贴领后价，需领补贴；页面显示 7.12 折，含满500减50；另可叠加最高返23京豆",
+  "price_reveal": true,
+  "currency": "CNY",
+  "variants": [
+    { "variant_id": "spu09_v01", "color": "星河银", "version": "标准版", "price": 461.55, "price_list": 649, "in_stock": true },
+    { "variant_id": "spu09_v02", "color": "星云粉", "version": "标准版", "price": null, "price_list": null, "in_stock": null },
+    { "variant_id": "spu09_v03", "color": "零度白", "version": "标准版", "price": null, "price_list": null, "in_stock": null },
+    { "variant_id": "spu09_v04", "color": "星空黑", "version": "标准版", "price": null, "price_list": null, "in_stock": null },
+    { "variant_id": "spu09_v05", "color": "星河银", "version": "王者荣耀朵莉亚限定款", "price": null, "price_list": null, "in_stock": null }
+  ],
+  "specs": { "佩戴方式": "入耳式", "延迟": "43ms 电竞低延迟", "连接": "星闪连接", "功能": "降噪、听声辨位", "充电接口": null, "蓝牙版本": null, "续航时间": null },
+  "selling_points": ["43ms 电竞低延迟", "降噪", "星闪连接", "听声辨位", "宿舍开黑适用", "王者荣耀联名限定款"],
+  "review_count": "1万+",
+  "rank_note": "精致送礼蓝牙耳机热卖榜·第19名",
+  "services": ["59元免基础运费", "一年质保", "7天无理由退货"],
+  "return_policy": null,
+  "source_url": null,
+  "captured_at": "2026-12-09",
+  "_missing": ["限定款价格", "续航/蓝牙版本", "完整服务条款", "商品页正式地址"]
+}

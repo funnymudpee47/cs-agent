@@ -1,0 +1,27 @@
+{
+  "spu_id": "spu06",
+  "name": "OPPO Enco Free4 真无线入耳式蓝牙降噪翻译耳机",
+  "model": "Enco Free4",
+  "brand": "OPPO",
+  "category": "3C > 耳机 > 真无线耳机",
+  "form_factor": "入耳式",
+  "price_display": "317.9",
+  "price_list": "399",
+  "price_note": "补贴领后价，需领政府补贴；同时有满200减25；另可叠加最高返15京豆",
+  "price_reveal": true,
+  "currency": "CNY",
+  "variants": [
+    { "variant_id": "spu06_v01", "color": "珠光白", "version": "标准版", "price": 317.9, "price_list": 399, "in_stock": true },
+    { "variant_id": "spu06_v02", "color": "水漾蓝", "version": "标准版", "price": null, "price_list": null, "in_stock": null },
+    { "variant_id": "spu06_v03", "color": "星瀚银", "version": "丹拿版", "price": null, "price_list": null, "in_stock": null }
+  ],
+  "specs": { "佩戴方式": "入耳式", "充电接口": "Type-C USB", "蓝牙版本": null, "续航时间": null, "降噪深度": null },
+  "selling_points": ["入耳式", "主动降噪", "翻译耳机", "超长续航", "丹拿调音（丹拿版）", "通用苹果/华为/小米手机"],
+  "review_count": "20万+",
+  "rank_note": "12月「蓝牙耳机金榜」TOP20",
+  "services": ["59元免基础运费", "可配送全球", "一年质保", "免费上门退换", "90天只换不修", "破损包退换", "7天价保", "供应商售后", "京东发货", "高价回收", "7天无理由退货"],
+  "return_policy": "7天无理由退货；一年质保；90天只换不修；破损包退换；7天价保",
+  "source_url": null,
+  "captured_at": "2026-12-09",
+  "_missing": ["水漾蓝/丹拿版价格", "续航/降噪深度/蓝牙版本", "商品介绍里的文字卖点", "商品页正式地址"]
+}

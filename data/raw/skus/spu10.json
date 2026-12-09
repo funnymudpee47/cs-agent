@@ -1,0 +1,33 @@
+{
+  "spu_id": "spu10",
+  "name": "华为 FreeBuds 7 悦影耳机 半入耳主动降噪蓝牙耳机",
+  "model": "FreeBuds 7",
+  "brand": "华为 HUAWEI",
+  "category": "3C > 耳机 > 真无线耳机",
+  "form_factor": "半入耳式",
+  "price_display": "849.15",
+  "price_list": "999",
+  "price_note": "国家补贴领后价，需领补贴；另可叠加最高返42京豆",
+  "price_reveal": true,
+  "currency": "CNY",
+  "variants": [
+    { "variant_id": "spu10_v01", "color": "日光橙", "version": "FreeBuds 7", "price": 849.15, "price_list": 999, "in_stock": true },
+    { "variant_id": "spu10_v02", "color": "月光白", "version": "FreeBuds 7", "price": null, "price_list": null, "in_stock": null },
+    { "variant_id": "spu10_v03", "color": "星空黑", "version": "FreeBuds 7", "price": null, "price_list": null, "in_stock": null },
+    { "variant_id": "spu10_v04", "color": "仲夏紫", "version": "FreeBuds 7", "price": null, "price_list": null, "in_stock": null },
+    { "variant_id": "spu10_v05", "color": "玫瑰金", "version": "FreeBuds 6", "price": null, "price_list": null, "in_stock": null },
+    { "variant_id": "spu10_v06", "color": "天际白", "version": "FreeBuds 6", "price": null, "price_list": null, "in_stock": null },
+    { "variant_id": "spu10_v07", "color": "星空黑", "version": "FreeBuds 6", "price": null, "price_list": null, "in_stock": null },
+    { "variant_id": "spu10_v08", "color": "极光紫", "version": "FreeBuds 6", "price": null, "price_list": null, "in_stock": null }
+  ],
+  "specs": { "佩戴方式": "半入耳式", "降噪": "主动降噪", "音质": "悦影音质", "兼容": "安卓/苹果手机通用", "充电接口": null, "蓝牙版本": null, "续航时间": null },
+  "selling_points": ["半入耳式", "主动降噪", "舒适稳固", "悦影音质", "安卓/苹果通用"],
+  "review_count": "10万+",
+  "rank_note": "半入耳式蓝牙耳机热卖榜·第18名",
+  "services": [],
+  "return_policy": null,
+  "source_url": null,
+  "captured_at": "2026-12-09",
+  "_missing": ["FreeBuds 6 各色价格（与 FreeBuds 7 不同代，不能沿用 849.15）", "续航/蓝牙版本", "服务条款", "商品页正式地址"],
+  "_note": "同一链接下同时挂 FreeBuds 7 与 FreeBuds 6 两代产品，价格体系不同，属于同页多代陷阱"
+}

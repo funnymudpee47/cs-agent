@@ -1,0 +1,27 @@
+{
+  "spu_id": "spu05",
+  "name": "OPPO Enco Air5 Pro 真无线降噪耳机 入耳式",
+  "model": "Enco Air5 Pro",
+  "brand": "OPPO",
+  "category": "3C > 耳机 > 真无线耳机",
+  "form_factor": "入耳式",
+  "price_display": "207.4",
+  "price_list": "269",
+  "price_note": "补贴领后价，需领政府补贴；同时有满200减25；另可叠加最高返10京豆",
+  "price_reveal": true,
+  "currency": "CNY",
+  "variants": [
+    { "variant_id": "spu05_v01", "color": "月珀白", "version": "标准版", "price": 207.4, "price_list": 269, "in_stock": true },
+    { "variant_id": "spu05_v02", "color": "雾夜黑", "version": "标准版", "price": null, "price_list": null, "in_stock": null }
+  ],
+  "specs": { "佩戴方式": "入耳式", "充电接口": "Type-C USB", "蓝牙版本": null, "续航时间": null, "降噪深度": null },
+  "selling_points": ["入耳式", "主动降噪", "超长续航", "通用苹果/华为/小米手机"],
+  "review_count": "10万+",
+  "rank_note": "12月「年度教育优惠金榜」TOP20",
+  "services": ["59元免基础运费", "可配送全球", "一年质保", "免费上门退换", "90天只换不修", "破损包退换", "7天价保", "供应商售后", "京东发货", "高价回收", "7天无理由退货"],
+  "return_policy": "7天无理由退货；一年质保；90天只换不修；破损包退换；7天价保",
+  "source_url": null,
+  "captured_at": "2026-12-09",
+  "_missing": ["雾夜黑价格", "续航/降噪深度/蓝牙版本", "商品介绍里的文字卖点", "商品页正式地址"],
+  "_note": "与 spu04 Air5s 到手价完全相同（207.4），是构造歧义题的天然素材"
+}

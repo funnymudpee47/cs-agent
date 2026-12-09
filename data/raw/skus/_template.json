@@ -1,0 +1,30 @@
+{
+  "sku_id": "sku01",
+  "name": "商品全称（含型号）",
+  "brand": "品牌",
+  "category": "3C > 手机",
+  "price": 3999,
+  "price_reveal": true,
+  "currency": "CNY",
+  "specs": {
+    "屏幕": "6.7 英寸 OLED 120Hz",
+    "处理器": "型号",
+    "电池": "5000mAh",
+    "充电": "67W 有线",
+    "重量": "205g",
+    "其他": ""
+  },
+  "selling_points": [
+    "卖点一，尽量保留官方原话",
+    "卖点二"
+  ],
+  "audience": "适用人群与场景",
+  "contraindications": "不适用人群 / 禁忌（没有就写 null）",
+  "box": "包装清单",
+  "return_policy": "7 天无理由 / 质保时长 / 特殊品类限制",
+  "faq": [
+    {"q": "常见问题原话", "a": "官方口径回答"}
+  ],
+  "source_url": "https://公开商品页地址",
+  "captured_at": "2026-12-10"
+}

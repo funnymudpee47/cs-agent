@@ -1,0 +1,28 @@
+{
+  "spu_id": "spu01",
+  "name": "OPPO Enco X3 真无线入耳式降噪蓝牙耳机",
+  "model": "Enco X3",
+  "brand": "OPPO",
+  "category": "3C > 耳机 > 真无线耳机",
+  "form_factor": "入耳式",
+  "price_display": "611.15",
+  "price_list": "719",
+  "price_note": "补贴领后价，需领政府补贴；另可叠加最高返30京豆",
+  "price_reveal": true,
+  "currency": "CNY",
+  "variants": [
+    { "variant_id": "spu01_v01", "color": "米白", "version": "有线充版", "price": 611.15, "price_list": 719, "in_stock": true },
+    { "variant_id": "spu01_v02", "color": "雅黑", "version": "有线充版", "price": null, "price_list": null, "in_stock": null },
+    { "variant_id": "spu01_v03", "color": "米白", "version": "无线充版", "price": 764.15, "price_list": 899, "in_stock": true },
+    { "variant_id": "spu01_v04", "color": "雅黑", "version": "无线充版", "price": null, "price_list": null, "in_stock": null }
+  ],
+  "specs": { "充电接口": "Type-C USB", "续航时间": null, "防水等级": null, "蓝牙版本": null, "降噪深度": null },
+  "selling_points": ["真无线入耳式", "AI 降噪", "超长续航", "通用苹果/华为/小米手机"],
+  "review_count": "10万+",
+  "rank_note": "入耳式主动降噪蓝牙耳机热卖榜·第28名",
+  "services": ["59元免基础运费", "可配送全球", "一年质保", "免费上门退换", "90天只换不修", "破损包退换", "7天价保", "供应商售后", "京东发货", "高价回收", "7天无理由退货"],
+  "return_policy": "7天无理由退货；一年质保；90天只换不修；破损包退换；7天价保",
+  "source_url": "https://item.jd.com/100409175892.html",
+  "captured_at": "2026-12-09",
+  "_missing": ["其余三个规格价格", "续航/防水/蓝牙版本/降噪深度", "商品介绍里的文字卖点", "适用人群与禁忌"]
+}

@@ -1,0 +1,43 @@
+{
+  "spu_id": "spu02",
+  "name": "OPPO Enco X4 真无线降噪蓝牙耳机",
+  "model": "Enco X4",
+  "brand": "OPPO",
+  "category": "3C > 耳机 > 真无线耳机",
+  "form_factor": "入耳式",
+  "price_display": "968.15",
+  "price_list": "1139",
+  "price_note": "补贴领后价，需领政府补贴；另可叠加最高返48京豆",
+  "price_reveal": true,
+  "currency": "CNY",
+  "variants": [
+    { "variant_id": "spu02_v01", "color": "柔白", "version": "标准版", "price": 968.15, "price_list": 1139, "in_stock": true },
+    { "variant_id": "spu02_v02", "color": "钛灰", "version": "标准版", "price": null, "price_list": null, "in_stock": null },
+    { "variant_id": "spu02_v03", "color": "粉金", "version": "标准版", "price": null, "price_list": null, "in_stock": null }
+  ],
+  "specs": {
+    "商品编号": "100409175892",
+    "国补备案型号": "Enco X4",
+    "场景": "音乐耳机",
+    "佩戴方式": "入耳式",
+    "充电接口": "Type-C USB",
+    "续航时间": "53小时",
+    "防尘性能": "IP55",
+    "防水等级": "IP55",
+    "主动降噪": "是（场景化智能降噪）",
+    "蓝牙版本": null,
+    "降噪深度": null,
+    "发声单元": null,
+    "耳机重量": null,
+    "充电盒电池容量": null
+  },
+  "selling_points": ["真无线入耳式", "场景化智能降噪", "AI 实时翻译", "通用苹果/华为/小米手机"],
+  "review_count": "1万+",
+  "rank_note": "12月「蓝牙/无线耳机新品金榜」TOP20；新品上市",
+  "services": ["59元免基础运费", "可配送全球", "一年质保", "免费上门退换", "90天只换不修", "破损包退换", "7天价保", "供应商售后", "京东发货", "高价回收", "7天无理由退货"],
+  "return_policy": "7天无理由退货；一年质保；90天只换不修；破损包退换；7天价保",
+  "source_url": "https://item.jd.com/100409175892.html",
+  "captured_at": "2026-12-09",
+  "_missing": ["钛灰/粉金两个规格价格", "包装清单", "降噪深度/蓝牙版本/发声单元/重量/电池容量", "商品介绍里的文字卖点"],
+  "_spec_note": "续航53小时、IP55、Type-C 来自同一商品编号下的参数区，归属 X3 还是 X4 待核实"
+}

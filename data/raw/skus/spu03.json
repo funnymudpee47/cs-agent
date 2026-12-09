@@ -1,0 +1,33 @@
+{
+  "spu_id": "spu03",
+  "name": "OPPO Enco Clip2 开放式耳夹式无线蓝牙耳机",
+  "model": "Enco Clip2",
+  "brand": "OPPO",
+  "category": "3C > 耳机 > 开放式耳夹耳机",
+  "form_factor": "开放式耳夹式",
+  "price_display": "611.15",
+  "price_list": "779",
+  "price_note": "基础款为补贴领后价；礼盒与耳饰套装不参与补贴，价格更高",
+  "price_reveal": true,
+  "currency": "CNY",
+  "variants": [
+    { "variant_id": "spu03_v01", "color": "粉黛海", "version": "基础款", "price": 611.15, "price_list": 779, "in_stock": true },
+    { "variant_id": "spu03_v02", "color": "晨雾白", "version": "基础款", "price": null, "price_list": null, "in_stock": null },
+    { "variant_id": "spu03_v03", "color": "深空灰", "version": "基础款", "price": null, "price_list": null, "in_stock": null },
+    { "variant_id": "spu03_v04", "color": "高光金", "version": "基础款", "price": null, "price_list": null, "in_stock": null },
+    { "variant_id": "spu03_v05", "color": "晨雾白", "version": "HEFANG 联名礼盒套装", "price": 1208, "price_list": null, "in_stock": true },
+    { "variant_id": "spu03_v06", "color": "粉黛海", "version": "耳饰套装", "price": 848.1, "price_list": null, "in_stock": true },
+    { "variant_id": "spu03_v07", "color": "晨雾白", "version": "耳饰套装", "price": 848.1, "price_list": null, "in_stock": true },
+    { "variant_id": "spu03_v08", "color": "深空灰", "version": "耳饰套装", "price": 848.1, "price_list": null, "in_stock": true },
+    { "variant_id": "spu03_v09", "color": "高光金", "version": "耳饰套装", "price": 848.1, "price_list": null, "in_stock": true }
+  ],
+  "specs": { "佩戴方式": "耳夹式（不入耳）", "充电接口": "Type-C USB", "蓝牙版本": null, "续航时间": null, "防护等级": null },
+  "selling_points": ["开放式耳夹式", "无感佩戴", "通用华为/小米手机", "HEFANG 联名礼盒可选"],
+  "review_count": "2万+",
+  "rank_note": "Hi-Res Audio 蓝牙耳机热卖榜·第30名",
+  "services": ["59元免基础运费", "可配送全球", "一年质保", "免费上门退换", "90天只换不修", "破损包退换", "7天价保", "供应商售后", "京东发货", "高价回收", "7天无理由退货"],
+  "return_policy": "7天无理由退货；一年质保；90天只换不修；破损包退换；7天价保",
+  "source_url": null,
+  "captured_at": "2026-12-09",
+  "_missing": ["四个基础款颜色的价格", "续航/防护等级/蓝牙版本", "商品介绍里的文字卖点", "商品页正式地址"]
+}
