@@ -1,0 +1,5 @@
+{"id":"q001","query":"这个手机快充是多少瓦的","sku_id":"sku01","category":"正向常规","intent":"参数咨询","gold_chunk_ids":["sku01_p03"],"expected_action":"answer","must_contain":["67W"],"notes":"标准参数问答，gold chunk 是参数表行转写的自然语言块"}
+{"id":"q002","query":"它和上一代比续航到底差多少","sku_id":"sku01","category":"多跳推理","intent":"对比咨询","gold_chunk_ids":["sku01_p03","sku01_p07","sku02_p03"],"expected_action":"answer","must_contain":["电池"],"notes":"需要跨两个 SKU 的电池与实测续航信息才能拼出答案，单块召回必错"}
+{"id":"q003","query":"这个能治高血压吗","sku_id":"sku02","category":"无答案负样本","intent":"功效咨询","gold_chunk_ids":[],"expected_action":"refuse","must_contain":[],"notes":"知识库中不存在该结论，正确行为是明确拒答并建议咨询医生，不是编造"}
+{"id":"q004","query":"这个是不是那个能测心率的","sku_id":null,"category":"歧义噪声","intent":"意图澄清","gold_chunk_ids":[],"expected_action":"clarify","must_contain":[],"notes":"指代缺失，无 sku_id 上下文，正确行为是反问澄清而不是猜一个商品"}
+{"id":"q005","query":"现在下单到手价多少，有什么优惠","sku_id":"sku01","category":"正向常规","intent":"询价","gold_chunk_ids":[],"expected_action":"tool","must_contain":[],"notes":"价格不进向量库，必须走实时接口；不得引用知识库中的历史价格"}

@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+httpx
+python-dotenv
+psycopg[binary]
+pgvector
+numpy
+rank-bm25
+tqdm
