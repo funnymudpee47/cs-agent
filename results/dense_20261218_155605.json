@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "mode": "dense",
+    "cases": "cases_biz.jsonl",
+    "n_chunks": 44,
+    "git_commit": "unknown",
+    "run_at": "2026-12-18T15:56:05"
+  },
+  "metrics": {
+    "dense": {
+      "n_total": 21,
+      "n_scored": 11,
+      "n_negative": 10,
+      "recall@5": 0.9091,
+      "recall@20": 0.9091,
+      "mrr": 0.7182,
+      "gold_coverage@20": 0.9091,
+      "by_category": {
+        "正向常规": {
+          "n": 7,
+          "recall@5": 0.8571,
+          "recall@20": 0.8571,
+          "mrr": 0.7429
+        },
+        "多跳推理": {
+          "n": 4,
+          "recall@5": 1.0,
+          "recall@20": 1.0,
+          "mrr": 0.675
+        }
+      }
+    }
+  },
+  "failures": {
+    "dense": [
+      {
+        "id": "b006",
+        "query": "FreeClip 一代能定制吗",
+        "spu_id": "spu08",
+        "category": "正向常规",
+        "intent": "卖点咨询",
+        "gold_chunk_ids": [
+          "spu08_selling_01"
+        ],
+        "expected_action": "answer",
+        "must_contain": [
+          "定制"
+        ],
+        "notes": "",
+        "ranked_ids": [
+          "spu04_variant_01",
+          "spu04_policy_01",
+          "spu03_selling_01",
+          "spu06_variant_01",
+          "spu03_policy_01",
+          "spu03_variant_01",
+          "spu08_variant_01",
+          "spu06_policy_01",
+          "spu02_policy_01",
+          "spu01_policy_01",
+          "spu02_variant_01",
+          "spu05_policy_01",
+          "spu01_variant_01",
+          "spu04_selling_01",
+          "spu09_variant_01",
+          "spu05_variant_01",
+          "spu10_variant_01",
+          "spu02_selling_01",
+          "spu01_selling_01",
+          "spu09_policy_01"
+        ]
+      }
+    ]
+  }
+}

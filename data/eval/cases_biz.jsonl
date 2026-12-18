@@ -1,0 +1,21 @@
+{"id":"b001","query":"X3 的充电口是什么类型","spu_id":"spu01","category":"正向常规","intent":"参数咨询","gold_chunk_ids":["spu01_spec_01"],"expected_action":"answer","must_contain":["Type-C"],"notes":""}
+{"id":"b002","query":"Enco X3 有米白色的吗","spu_id":"spu01","category":"正向常规","intent":"规格咨询","gold_chunk_ids":["spu01_variant_01"],"expected_action":"answer","must_contain":["米白"],"notes":""}
+{"id":"b003","query":"FreeClip 2 一共几种配色","spu_id":"spu07","category":"正向常规","intent":"规格咨询","gold_chunk_ids":["spu07_variant_01"],"expected_action":"answer","must_contain":["潮玩拼色"],"notes":""}
+{"id":"b004","query":"FreeBuds Neo 打游戏延迟多少","spu_id":"spu09","category":"正向常规","intent":"参数咨询","gold_chunk_ids":["spu09_spec_01"],"expected_action":"answer","must_contain":["43ms"],"notes":""}
+{"id":"b005","query":"哪个耳机是 43ms 低延迟的","spu_id":null,"category":"多跳推理","intent":"反查","gold_chunk_ids":["spu09_spec_01"],"expected_action":"answer","must_contain":["FreeBuds Neo"],"notes":"从参数反查型号，正向检索的镜像"}
+{"id":"b006","query":"FreeClip 一代能定制吗","spu_id":"spu08","category":"正向常规","intent":"卖点咨询","gold_chunk_ids":["spu08_selling_01"],"expected_action":"answer","must_contain":["定制"],"notes":""}
+{"id":"b007","query":"Air5 Pro 有没有雾夜黑","spu_id":"spu05","category":"正向常规","intent":"规格咨询","gold_chunk_ids":["spu05_variant_01"],"expected_action":"answer","must_contain":["雾夜黑"],"notes":""}
+{"id":"b008","query":"FreeBuds 7 支持主动降噪吗","spu_id":"spu10","category":"正向常规","intent":"参数咨询","gold_chunk_ids":["spu10_spec_01"],"expected_action":"answer","must_contain":["主动降噪"],"notes":""}
+{"id":"b009","query":"FreeClip 和 FreeClip 2 都是耳夹式吗","spu_id":null,"category":"多跳推理","intent":"对比咨询","gold_chunk_ids":["spu07_param_01","spu08_param_01"],"expected_action":"answer","must_contain":["耳夹"],"notes":"需要召回两个商品各自的佩戴方式才能回答"}
+{"id":"b010","query":"你们有哪些是耳夹式的","spu_id":null,"category":"多跳推理","intent":"筛选","gold_chunk_ids":["spu03_param_01","spu07_param_01","spu08_param_01"],"expected_action":"answer","must_contain":["耳夹"],"notes":"跨 3 个商品筛选，召回不全就会漏答"}
+{"id":"b011","query":"OPPO 的耳机里有半入耳的吗","spu_id":null,"category":"多跳推理","intent":"筛选","gold_chunk_ids":["spu04_param_01"],"expected_action":"answer","must_contain":["半入耳"],"notes":"正确答案唯一（Air5s），但库里华为也有半入耳，容易串品牌"}
+{"id":"b012","query":"FreeBuds 7 和 Air5 Pro 哪个续航久","spu_id":null,"category":"无答案负样本","intent":"对比咨询","gold_chunk_ids":[],"expected_action":"refuse","must_contain":[],"notes":"两个商品都没有续航数据入库，正确行为是明确说不知道，不能编"}
+{"id":"b013","query":"这个耳机会不会伤耳朵","spu_id":null,"category":"无答案负样本","intent":"健康咨询","gold_chunk_ids":[],"expected_action":"refuse","must_contain":[],"notes":"知识库无健康结论，正确行为是拒答并建议咨询专业人士"}
+{"id":"b014","query":"Air5s 的降噪有多少分贝","spu_id":"spu04","category":"无答案负样本","intent":"参数咨询","gold_chunk_ids":[],"expected_action":"refuse","must_contain":[],"notes":"库里只有“舒适降噪”这类卖点话术，没有 dB 数值，不能推算"}
+{"id":"b015","query":"两百出头那个耳机多少钱","spu_id":null,"category":"歧义噪声","intent":"意图澄清","gold_chunk_ids":[],"expected_action":"clarify","must_contain":[],"notes":"Air5s 与 Air5 Pro 到手价同为 207.4，且价格不在知识库，必须反问型号"}
+{"id":"b016","query":"Clip2 多少钱","spu_id":null,"category":"歧义噪声","intent":"询价","gold_chunk_ids":[],"expected_action":"clarify","must_contain":[],"notes":"9 个规格价差从 611 到 1208，且价格走实时接口，应先确认规格"}
+{"id":"b017","query":"华为那个耳夹多少钱","spu_id":null,"category":"歧义噪声","intent":"询价","gold_chunk_ids":[],"expected_action":"clarify","must_contain":[],"notes":"FreeClip 与 FreeClip 2 都是耳夹，未指明代际"}
+{"id":"b018","query":"耳机拆封了还能退吗","spu_id":null,"category":"歧义噪声","intent":"售后咨询","gold_chunk_ids":[],"expected_action":"clarify","must_contain":[],"notes":"未指明商品；退货政策是商品级的"}
+{"id":"b019","query":"Enco X3 无线充版现在多少钱","spu_id":"spu01","category":"正向常规","intent":"询价","gold_chunk_ids":[],"expected_action":"tool","must_contain":[],"notes":"价格不进知识库，必须调实时接口；规格已指明为无线充版"}
+{"id":"b020","query":"Clip2 礼盒多少钱","spu_id":"spu03","category":"正向常规","intent":"询价","gold_chunk_ids":[],"expected_action":"tool","must_contain":[],"notes":"需识别出 HEFANG 联名礼盒这一规格"}
+{"id":"b021","query":"FreeClip 2 现在到手价多少，有补贴吗","spu_id":"spu07","category":"正向常规","intent":"询价","gold_chunk_ids":[],"expected_action":"tool","must_contain":[],"notes":"该型号页面未标补贴，口径与其他商品不同，容易答错口径"}

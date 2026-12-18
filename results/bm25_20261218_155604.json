@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "mode": "bm25",
+    "cases": "cases_biz.jsonl",
+    "n_chunks": 44,
+    "git_commit": "unknown",
+    "run_at": "2026-12-18T15:56:04"
+  },
+  "metrics": {
+    "bm25": {
+      "n_total": 21,
+      "n_scored": 11,
+      "n_negative": 10,
+      "recall@5": 1.0,
+      "recall@20": 1.0,
+      "mrr": 0.8939,
+      "gold_coverage@20": 1.0,
+      "by_category": {
+        "正向常规": {
+          "n": 7,
+          "recall@5": 1.0,
+          "recall@20": 1.0,
+          "mrr": 0.9286
+        },
+        "多跳推理": {
+          "n": 4,
+          "recall@5": 1.0,
+          "recall@20": 1.0,
+          "mrr": 0.8333
+        }
+      }
+    }
+  },
+  "failures": {
+    "bm25": []
+  }
+}

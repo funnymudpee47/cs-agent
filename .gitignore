@@ -8,6 +8,9 @@ venv*/
 .env
 .env.*
 
+# 本地模型权重（体积大，按 scripts/download_model.py 自行下载）
+models/
+
 # 评测缓存与本地库
 .cache/
 *.sqlite

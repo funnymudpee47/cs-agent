@@ -8,3 +8,5 @@ pgvector
 numpy
 rank-bm25
 tqdm
+onnxruntime
+tokenizers==0.21.1
